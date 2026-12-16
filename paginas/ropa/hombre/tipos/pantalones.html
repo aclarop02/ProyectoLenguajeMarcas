@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Abrigos</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+     
+      background-color:white;
+      color: black;
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 55px;
+    }
+
+   
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .tarjeta {
+      background-color: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); ;
+      transition: transform 0.3s;
+    }
+
+    .tarjeta:hover {
+      transform: translateY(-6px);
+    }
+
+    .tarjeta h3 {
+      font-weight: normal;
+      margin-bottom: 5px;
+    }
+
+    .precio {
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Abrigos</h1>
+    
+
+    <section class="productos">
+      <article class="tarjeta">
+        <h3>Chaqueta acolchada</h3>
+        <p class="precio">29,99 €</p>
+      </article>
+
+      <article class="tarjeta">
+        <h3>Abrigo largo de lana</h3>
+        <p class="precio">89,99 €</p>
+      </article>
+
+      <article class="tarjeta">
+        <h3>Parka con capucha</h3>
+        <p class="precio">59,99 €</p>
+      </article>
+
+      <article class="tarjeta">
+        <h3>Plumífero ligero</h3>
+        <p class="precio">39,99 €</p>
+      </article>
+
+      <article class="tarjeta">
+        <h3>Trench clásico</h3>
+        <p class="precio">49,99 €</p>
+      </article>
+
+      <article class="tarjeta">
+        <h3>Chaqueta doble faz</h3>
+        <p class="precio">39,99 €</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
